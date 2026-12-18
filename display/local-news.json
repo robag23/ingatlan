@@ -1,11 +1,7 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "source": "https://www.szigetvar.hu/hu/node/1",
   "news": [
-    {
-      "date": "",
-      "title": "Zrínyi tér"
-    },
     {
       "date": "dec. 16.",
       "title": "Tervezett áramszünet módosulása"
@@ -17,6 +13,10 @@
     {
       "date": "Oktatási intézmény",
       "title": "Zrínyi vár"
+    },
+    {
+      "date": "Oktatási intézmény",
+      "title": "Zrínyi tér"
     },
     {
       "date": "Oktatási intézmény",
