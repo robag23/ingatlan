@@ -1,7 +1,11 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "https://www.szigetvar.hu/hu/node/1",
   "news": [
+    {
+      "date": "",
+      "title": "Zágon Gyula állandó kiállítás"
+    },
     {
       "date": "dec. 16.",
       "title": "Tervezett áramszünet módosulása"
@@ -17,10 +21,6 @@
     {
       "date": "Oktatási intézmény",
       "title": "Zrínyi tér"
-    },
-    {
-      "date": "Oktatási intézmény",
-      "title": "Közérdekű információk"
     }
   ]
 }
